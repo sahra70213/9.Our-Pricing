@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    text-align: center;
+     padding-top: 60px;
+    font-family: 'sans-serif', 'arial';
+    justify-items: center;
+    
+
+}
+
+h1{
+    color:#6f7390; 
+}
+
+.container{
+display: block;
+margin-top: 60px;
+justify-content: center;
+}
+
+.price{
+    width: 350px;
+    display: inline-block;
+    margin: 10px 5px;
+    padding: 60px 30px;
+     border-radius: 10px;
+
+}
+
+div.chosen{
+    width: 350px;
+    background-color: #a6a9e1;
+     color:white;
+    display: inline-block;
+    margin: 10px 5px;
+    padding: 60px 30px;
+     border-radius: 10px;}
+
+.price h3{   
+    color: #6b6b83;
+}
+
+.price h2{
+    color: #4c4f60;    font-size: 4rem;
+    margin-bottom: 20px;
+
+
+}
+.chosen h2 {
+     font-size: 4rem;
+        margin-bottom: 20px;
+
+}
+
+.price ul li{
+    color: #6b6b83;    
+}
+
+li {
+     height: 50px;
+     padding:10px ;
+    justify-content: center;
+     list-style: none;
+     font-weight: bold;
+
+}
+
+h3 {
+    display:block;
+    font-size: large;
+     margin-bottom: 10px;
+
+}
+
+button{
+    display: inline-block;
+    height: 40px;
+    width: 80%;
+    margin-top: 15px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+     border-radius: 5px;
+     background-color: #7276e1;
+     color: white;
+     font-weight: bold;
+     border-style: none;
+
+
+}
+.chosen button{
+    display: inline-block;
+    height: 40px;
+    width: 80%;
+    margin-top: 15px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+     border-radius: 5px;
+     background-color: white;
+     color:  #7276e1;
+     font-weight: bold;
+     border-style: none;
+}
+hr{
+justify-self: center;   
+ width: 80%;
+ margin-bottom: 10px;
+ background-color: #67686d;
+}
